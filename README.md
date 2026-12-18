@@ -12,4 +12,4 @@ This Python sample uses Azure OpenAI function calling to look up the status of a
   - `uv run main.py`
 - At the prompt, try asking “What's the status of ticket INC1042?”
 
-- For a complete guide, check out my blog post on [Function Calling from Scratch with Microsoft Foundry and Python](https://davemccollough.com).
+- For a complete guide, check out my blog post on [Function Calling from Scratch with Microsoft Foundry and Python](https://davemccollough.com/2026/12/18/function-calling-from-scratch-with-microsoft-foundry-and-python/).
